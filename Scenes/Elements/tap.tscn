@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b12t1oye2a43c"]
+
+[ext_resource type="Texture2D" uid="uid://bkg150ixda4q6" path="res://Assets/Sprites/MusicTaps/tap.png" id="1_7nd8f"]
+[ext_resource type="Script" uid="uid://bhbybay7tpsio" path="res://Scripts/tap.gd" id="1_y2sep"]
+[ext_resource type="Script" uid="uid://da3qkirh10w63" path="res://Scripts/tap_area2d.gd" id="2_y2sep"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q813p"]
+radius = 47.5
+
+[node name="Tap" type="Node2D" unique_id=1269261869 node_paths=PackedStringArray("tap_area")]
+script = ExtResource("1_y2sep")
+tap_area = NodePath("Area2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293969394]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_7nd8f")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1484752927]
+script = ExtResource("2_y2sep")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1697067164]
+shape = SubResource("CircleShape2D_q813p")

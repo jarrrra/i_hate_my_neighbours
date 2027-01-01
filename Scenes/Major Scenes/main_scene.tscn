@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ba16kvy1vp80a"]
+
+[ext_resource type="PackedScene" uid="uid://b12t1oye2a43c" path="res://Scenes/Elements/tap.tscn" id="1_t4re4"]
+
+[node name="MainScene" type="Node2D" unique_id=2000555243]
+
+[node name="Tap" parent="." unique_id=1269261869 instance=ExtResource("1_t4re4")]
+position = Vector2(229, 162)
+
+[node name="Tap2" parent="." unique_id=182345675 instance=ExtResource("1_t4re4")]
+position = Vector2(886, 524)
+
+[node name="Tap3" parent="." unique_id=1971325183 instance=ExtResource("1_t4re4")]
+position = Vector2(894, 142)
